@@ -3,12 +3,10 @@
 # ✨ Glass & Neon CSS Studio
 
 **Interactive visual Glassmorphism, Neon Glow & Mesh Gradient generator for web developers and UI designers.**
+[🚀 Launch Live Studio](https://romanovyanush-ux.github.io/glass-neon-studio/)
 
-[![Live Demo](https://shields.io)](https://github.io)
-[![Zero Dependencies](https://shields.io)](https://github.com)
-[![Single File](https://shields.io)](https://github.com)
+• [📢 Telegram Channel](https://t.me/RJPROECT) 
 
-[🚀 Launch Live Studio](https://github.io) • [📢 Telegram Channel](https://t.me)
 
 </div>
 
@@ -38,7 +36,9 @@ Built as a **100% client-side, zero-dependency** single HTML file that runs inst
 
 ## 🚀 Quick Start
 
-1. **Use Online:** Open the [Live Studio](https://github.io) directly in your browser—no installation required.
+1. **Use Online:** Open the [Live Studio](https://romanovyanush-ux.github.io/glass-neon-studio/)
+
+ directly in your browser—no installation required.
 2. **Run Locally:** Download `index.html` from this repository and open it in any browser.
 3. **Export Styles:** Customize your card, switch between **Pure CSS** or **Tailwind CSS**, and click **Copy Code**.
 
@@ -48,4 +48,5 @@ Built as a **100% client-side, zero-dependency** single HTML file that runs inst
 
 Free to use for personal and commercial web projects.
 
-Created by **PROJECTS يانوش COMPANY** — follow updates on [Telegram](https://t.me).
+Created by **PROJECTS يانوش COMPANY** — follow updates on [Telegram](https://t.me/RJPROECT) 
+
